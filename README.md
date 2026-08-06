@@ -6,7 +6,7 @@ The lab uses an isolated network for DNS, Samba, firewall, and permission testin
 
 ## Architecture
 
-![EneasLab architecture](student-guide/assets/diagrams/lab-architecture.png)
+![EneasLab architecture](guide/assets/diagrams/lab-architecture.png)
 
 | Component | Role | Lab address |
 |---|---|---|
