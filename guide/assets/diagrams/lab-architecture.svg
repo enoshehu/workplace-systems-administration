@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">EneasLab architecture</title>
+  <desc id="desc">An Apple Silicon host runs two ARM64 QEMU virtual machines in UTM. Both use Shared Network for updates and a common Host Network for isolated DNS, SMB, PowerShell, Pester, firewall, and NTFS testing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="host" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="ubu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ea580c"/>
+      <stop offset="1" stop-color="#c2410c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1440" cy="120" r="260" fill="#1e293b" opacity="0.33"/>
+  <circle cx="130" cy="820" r="300" fill="#172554" opacity="0.25"/>
+
+  <text x="88" y="86" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="44" font-weight="700">EneasLab</text>
+  <text x="88" y="126" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">Workplace Systems Administration · target architecture</text>
+  <rect x="1270" y="72" width="242" height="48" rx="24" fill="#172033" stroke="#334155"/>
+  <text x="1391" y="103" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600">ARM64 · UTM/QEMU</text>
+
+  <g filter="url(#shadow)">
+    <rect x="460" y="164" width="680" height="116" rx="28" fill="#182235" stroke="#334155" stroke-width="2"/>
+    <rect x="460" y="164" width="12" height="116" rx="6" fill="url(#host)"/>
+    <text x="510" y="211" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700">Apple Silicon host</text>
+    <text x="510" y="248" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">ARM64 macOS · UTM/QEMU</text>
+  </g>
+
+  <path d="M800 280 L800 346" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="185" y="350" width="520" height="112" rx="24" fill="#111c2f" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="232" cy="394" r="14" fill="#60a5fa"/>
+    <text x="264" y="399" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="700">UTM Shared Network</text>
+    <text x="232" y="434" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">Internet access for updates and packages</text>
+
+    <rect x="895" y="350" width="520" height="112" rx="24" fill="#111c2f" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="942" cy="394" r="14" fill="#fbbf24"/>
+    <text x="974" y="399" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="700">UTM Host Network · Network 0</text>
+    <text x="942" y="434" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">10.20.30.0/24 · static addressing · no UTM DHCP</text>
+  </g>
+
+  <path d="M445 462 L520 533" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M1155 462 L1080 533" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M445 462 L1000 533" stroke="#475569" stroke-width="2" stroke-dasharray="10 10"/>
+  <path d="M1155 462 L600 533" stroke="#475569" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <g filter="url(#shadow)">
+    <rect x="150" y="535" width="610" height="270" rx="30" fill="url(#win)"/>
+    <text x="202" y="591" fill="#dbeafe" font-family="SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700">ENEASLAB-WIN11</text>
+    <text x="202" y="633" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="31" font-weight="750">Windows 11 Pro ARM64</text>
+    <text x="202" y="674" fill="#dbeafe" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20">10.20.30.10 · DNS 10.20.30.20</text>
+    <line x1="202" y1="704" x2="708" y2="704" stroke="#93c5fd" opacity="0.45"/>
+    <text x="202" y="744" fill="#eff6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">GUI administration · PowerShell · Pester</text>
+    <text x="202" y="778" fill="#eff6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Firewall · NTFS effective-permission tests</text>
+
+    <rect x="840" y="535" width="610" height="270" rx="30" fill="url(#ubu)"/>
+    <text x="892" y="591" fill="#ffedd5" font-family="SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700">eneaslab-files</text>
+    <text x="892" y="633" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="31" font-weight="750">Ubuntu Desktop ARM64</text>
+    <text x="892" y="674" fill="#ffedd5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20">10.20.30.20 · files.eneaslab.test</text>
+    <line x1="892" y1="704" x2="1398" y2="704" stroke="#fed7aa" opacity="0.45"/>
+    <text x="892" y="744" fill="#fff7ed" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">GUI: Settings · Files · graphical editor</text>
+    <text x="892" y="778" fill="#fff7ed" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Terminal: dnsmasq · Samba · verification</text>
+  </g>
+
+  <path d="M760 670 L840 670" stroke="#f8fafc" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M840 696 L760 696" stroke="#f8fafc" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="800" y="650" text-anchor="middle" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, monospace" font-size="16">DNS · SMB</text>
+
+  <text x="800" y="862" text-anchor="middle" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16">Target: isolated static networking · Linux DNS/SMB · Windows security and validation</text>
+</svg>
