@@ -4,6 +4,8 @@ Windows and Linux systems-administration lab built with Windows 11, Ubuntu Deskt
 
 The lab uses an isolated network for DNS, Samba, firewall, and permission testing while keeping internet access on a separate virtual adapter. Configuration is documented with sanitized screenshot evidence.
 
+> **Status: in progress.** Planning, VM builds and the host-only network are done; static addressing, DNS, Samba and the Pester test run are next. Progress is tracked in [STATUS.md](STATUS.md).
+
 ## Architecture
 
 ![EneasLab architecture](guide/assets/diagrams/lab-architecture.png)
@@ -26,7 +28,7 @@ Target services:
 
 | Path | Contents |
 |---|---|
-| [`student-guide/`](student-guide/) | Stage instructions and evidence index |
+| [`guide/`](guide/) | Step-by-step build guide and evidence index |
 | [`project/config/`](project/config/) | Non-secret configuration and network plan |
 | [`project/linux/`](project/linux/) | dnsmasq and Samba configuration |
 | [`project/windows/`](project/windows/) | PowerShell administration scripts |
@@ -35,14 +37,13 @@ Target services:
 
 ## Current status
 
-Stages 00–01 are complete. VM and network evidence is partially complete; static addressing and service validation remain open. See the concise [status tracker](STATUS.md) and [evidence index](student-guide/evidence-index.md).
+Stages 00–01 are complete. VM and network evidence is partially complete; static addressing and service validation remain open. See the concise [status tracker](STATUS.md) and [evidence index](guide/evidence-index.md).
 
 ## Documentation
 
-- [Student guide](student-guide/README.md)
+- [Build guide](guide/README.md)
 - [Network plan](project/config/network-plan.md)
 - [Project status report](project/results/final/project-status-report.md)
-- [Evidence audit](project/results/final/evidence-audit-report.md)
 - [Project boundaries](PROJECT-BOUNDARIES.md)
 
 ## Evidence policy
