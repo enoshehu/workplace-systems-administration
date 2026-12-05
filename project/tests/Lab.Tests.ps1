@@ -147,6 +147,18 @@ Describe 'EneasLab Samba share' -Tag 'SMB' {
             Should -Not -BeNullOrEmpty
     }
 
+    It 'uses an encrypted and signed SMB 3 connection' {
+        if (-not $smbDriveCreated) {
+            throw 'The SMB security test cannot run because the share was not mapped.'
+        }
+
+        $connection = Get-SmbConnection -ServerName $config.DnsServiceName `
+            -ShareName $config.ShareName -ErrorAction Stop | Select-Object -First 1
+        [version]$connection.Dialect | Should -BeGreaterOrEqual ([version]'3.0')
+        $connection.Encrypted | Should -BeTrue
+        $connection.Signed | Should -BeTrue
+    }
+
     It 'creates, reads, modifies, and deletes a unique test file' {
         if (-not $smbDriveCreated) {
             throw 'The Samba lifecycle test cannot run because the share was not mapped.'

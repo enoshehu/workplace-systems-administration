@@ -107,4 +107,4 @@ Use native image formats. Crop clocks, dates, timestamps, credentials, serial nu
 
 ## Security notes
 
-The configuration permits SMB2 or later, disables guests and NetBIOS, and binds to the lab interface. If UFW is active, the setup script allows TCP 445 only from `10.20.30.0/24`.
+The configuration requires SMB 3 or later with signing and encryption (Windows 11 supports both), disables guests and NetBIOS, and binds to the lab interface. Older SMB versions are refused because SMB 1 is a common attack path and SMB 2 cannot encrypt traffic. If UFW is active, the setup script allows TCP 445 only from `10.20.30.0/24`.

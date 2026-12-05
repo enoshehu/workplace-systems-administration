@@ -1,6 +1,6 @@
 # Project status
 
-**Evidence:** 19 of 105 accepted items (18%)  
+**Evidence:** 18 of 105 accepted items (17%)  
 **Current focus:** static networking and clean VM evidence
 
 ## Stage checklist
@@ -27,4 +27,4 @@
 - Windows TPM/Secure Boot output and clean stopped-VM records are still missing.
 - DNS, Samba, Windows controls, and testing follow after Stage 05 passes.
 
-Detailed progress is recorded in the [evidence index](student-guide/evidence-index.md) and [status report](project/results/final/project-status-report.md).
+Detailed progress is recorded in the [evidence index](guide/evidence-index.md) and [status report](project/results/final/project-status-report.md).

@@ -82,7 +82,7 @@ UTM stage copies are stored outside the documentation folder.
 
 **Figure C01-S02:** Sanitized host processor and memory summary.
 
-![Project structure](assets/screenshots/01-planning/C01-S03-HOST-project-folder-created.png)
+> Screenshot pending: C01-S03 will be added after it passes the publication checks.
 
 **Figure C01-S03:** Project folders created without displaying a local path or personal attribution.
 

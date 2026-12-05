@@ -10,7 +10,7 @@ This is the central register for EneasLab screenshots and document-based evidenc
 | C00-S04 | 00 | HOST | Requirement traceability | `00-project-overview.md#requirement-traceability` | Complete |
 | C01-S01 | 01 | HOST | UTM version | `assets/screenshots/01-planning/C01-S01-HOST-utm-version.jpg` | Complete |
 | C01-S02 | 01 | HOST | Sanitized Apple Silicon processor and memory | `assets/screenshots/01-planning/C01-S02-HOST-apple-silicon-resources.jpg` | Complete |
-| C01-S03 | 01 | HOST | Project-folder structure created | `assets/screenshots/01-planning/C01-S03-HOST-project-folder-created.png` | Complete |
+| C01-S03 | 01 | HOST | Project-folder structure created | — | Planned |
 | C01-S04 | 01 | HOST | UTM manager with working `Linux` Ubuntu VM selected | `assets/screenshots/01-planning/C01-S04-HOST-utm-manager-initial.jpg` | Complete |
 | C02-S01 | 02 | HOST | Sanitized UTM Host Network `Network 0` overview | — | Planned |
 | C02-S02 | 02 | HOST | Host Network DHCP disabled | `assets/screenshots/02-utm-network/C02-S02-HOST-host-network-no-dhcp.png` | Complete |

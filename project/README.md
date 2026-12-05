@@ -35,4 +35,4 @@ Run configuration scripts from an elevated PowerShell session. Enter passwords i
 
 - [Project status](../STATUS.md)
 - [Results](results/README.md)
-- [Evidence index](../student-guide/evidence-index.md)
+- [Evidence index](../guide/evidence-index.md)

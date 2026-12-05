@@ -4,5 +4,5 @@ The current architecture diagram and system summary are maintained in the [main 
 
 Source assets:
 
-- [SVG](../../student-guide/assets/diagrams/lab-architecture.svg)
-- [PNG](../../student-guide/assets/diagrams/lab-architecture.png)
+- [SVG](../../guide/assets/diagrams/lab-architecture.svg)
+- [PNG](../../guide/assets/diagrams/lab-architecture.png)
